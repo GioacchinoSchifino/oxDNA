@@ -1,0 +1,21 @@
+{
+  "parser_git_blob": "a3c4fa864b262d5f3c0d580e2c74f66fd5e3bad0",
+  "upstream_commit": "0047339dd4907c2790468f24d4433840c268f248",
+  "baseline": "c71ebf1e343169bd878b0fb08b5e7adb5bee6e94",
+  "compilers": {
+    "g++": "g++ (Debian 14.2.0-19) 14.2.0",
+    "clang++": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+  },
+  "cases_per_run": 3548,
+  "configs": 16,
+  "rounding_modes": [
+    "nearest",
+    "down",
+    "up",
+    "zero"
+  ],
+  "total_differential_comparisons": 227072,
+  "total_independent_checks": 744,
+  "candidate_baseline_differences": 0,
+  "independent_failures": 0
+}
